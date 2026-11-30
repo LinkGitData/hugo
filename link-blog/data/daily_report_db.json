@@ -4,6 +4,32 @@
       "name": "臻鼎-KY",
       "history": [
         {
+          "date": "2026-11-30",
+          "prev_price": "346.50",
+          "price": "346.50",
+          "change": "0.00%",
+          "technical": {
+            "MA_Trend": "跌破所有均線，空頭排列",
+            "MA20": "383.90",
+            "MA60": "474.75",
+            "RSI_Value": "40.0 (偏空)",
+            "MACD_Status": "MACD 零軸下死亡交叉，綠柱放大，空頭表態。"
+          },
+          "institutional": {
+            "Foreign": "-2,349 張",
+            "InvestmentTrust": "+1,402 張",
+            "Dealer": "-233 張"
+          },
+          "advice": "臻鼎-KY目前股價收於346.50元，漲跌幅0.00%。技術面已全面跌破均線呈空頭排列，且MACD於零軸下方死亡交叉，綠柱持續放大，顯示賣壓沉重。雖有投信小幅回補，但外資調節力道明顯，RSI偏空，整體盤勢趨弱，短期內建議投資人嚴控倉位，避免過度接刀，等待止跌跡象明確後再行布局。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標全面轉空，且外資法人持續提款，風險較高。保守型投資人建議完全避開或空手觀望，等待股價在底部出現長下影線或量縮築底訊號後再考慮。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：315.00元以下 &nbsp;|&nbsp; 賣出防守：360.00元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：投信近期逢低布局有支撐跡象，惟趨勢仍向下。建議採取區間操作，僅在支撐區間少量布局，並設定嚴格的停損紀律以應對可能的下探風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：325.00~335.00元 &nbsp;|&nbsp; 賣出防守：355.00元</span></div><div>⚡ <strong>積極型</strong>：看好投信買超具備抗跌性，可嘗試在破線後的慣性震盪中進行短線快進快出，捕捉反彈行情，但需嚴格執行停損以防止虧損擴大。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：340.00~346.50元 &nbsp;|&nbsp; 賣出防守：352.00元</span></div>",
+          "overall_recommendation": "建議採取【保守】策略。主因是目前均線呈現空頭排列且MACD綠柱擴大，技術面疲弱；雖然投信有買盤，但外資籌碼持續流出，顯示賣壓仍未消化完畢，現階段進場風險大於收益，建議靜待技術面修正改善後再動作。",
+          "financial": {
+            "Revenue_YoY": "+12.5%",
+            "Gross_Margin": "18.2%",
+            "EPS": "8.50"
+          }
+        },
+        {
           "date": "2026-11-27",
           "prev_price": "355.50",
           "price": "346.50",
@@ -3952,6 +3978,32 @@
       "name": "Alphabet (Class A)",
       "history": [
         {
+          "date": "2026-11-30",
+          "prev_price": "273.10",
+          "price": "274.96",
+          "change": "+0.68%",
+          "technical": {
+            "MA_Trend": "跌破所有均線，空頭排列",
+            "MA20": "282.36",
+            "MA60": "319.63",
+            "RSI_Value": "38.3 (偏空)",
+            "MACD_Status": "MACD 低檔黃金交叉或綠柱縮減，空方力道衰退。"
+          },
+          "institutional": {
+            "Foreign": "",
+            "InvestmentTrust": "",
+            "Dealer": ""
+          },
+          "advice": "GOOGL目前報價274.96，雖微漲0.68%，但技術面已跌破所有均線呈空頭排列，RSI 38.3顯示偏空格局未改。所幸MACD綠柱縮減，空方力道暫緩。考量趨勢向下，操作上不宜過度追高，應靜待底部打底訊號確立，或於技術性反彈時控制部位，避免在跌勢中盲目承接。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術面完全空頭且均線壓制明顯，保守投資人應避開目前弱勢盤局，待股價重回季線之上再佈局。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：250.00~255.00 元 &nbsp;|&nbsp; 賣出防守：300.00 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：MACD出現空方力道衰退跡象，中庸投資人可於支撐區間少量佈局，若無法守住關鍵價位應即刻停損。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：265.00~270.00 元 &nbsp;|&nbsp; 賣出防守：288.00 元</span></div><div>⚡ <strong>積極型</strong>：看好MACD黃金交叉潛力，積極型投資人可嘗試搶反彈，但需嚴格遵守交易紀律以防空頭反撲。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：273.00~274.50 元 &nbsp;|&nbsp; 賣出防守：282.00 元</span></div>",
+          "overall_recommendation": "建議採取【保守】策略。原因為GOOGL技術面處於空頭排列且均線蓋頭，儘管MACD有轉強跡象，但整體走勢尚未翻多，建議持盈保泰，觀察股價能否在270元附近站穩後再行評估加碼。",
+          "financial": {
+            "Revenue_YoY": "+14.8%",
+            "Gross_Margin": "56.4%",
+            "EPS": "5.80"
+          }
+        },
+        {
           "date": "2026-11-27",
           "prev_price": "273.10",
           "price": "273.10",
@@ -7827,6 +7879,32 @@
       "name": "健鼎",
       "history": [
         {
+          "date": "2026-11-30",
+          "prev_price": "483.50",
+          "price": "483.50",
+          "change": "0.00%",
+          "technical": {
+            "MA_Trend": "均線糾結，震盪整理",
+            "MA20": "470.45",
+            "MA60": "514.56",
+            "RSI_Value": "49.5 (偏空)",
+            "MACD_Status": "MACD 低檔黃金交叉或綠柱縮減，空方力道衰退。"
+          },
+          "institutional": {
+            "Foreign": "-516 張",
+            "InvestmentTrust": "+61 張",
+            "Dealer": "+37 張"
+          },
+          "advice": "健鼎(3044)目前報價483.50元，漲跌幅為0.00%。技術面上均線呈糾結狀，顯示股價進入區間整理。MACD雖出現低檔黃金交叉跡象，但RSI數值偏空，且外資持續小幅賣超，籌碼面動能不足。建議投資人採取區間操作策略，等待均線突破方向明確後再行佈局，不宜過度追高。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：籌碼面外資賣壓未散，均線糾結顯示市場方向不明，保守型建議採取低接策略以避開震盪風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：460~465元 &nbsp;|&nbsp; 賣出防守：505元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：MACD綠柱縮減展現空方疲態，若股價能守穩整數關卡，有望展開反彈行情，適合分批介入。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：475~480元 &nbsp;|&nbsp; 賣出防守：515元</span></div><div>⚡ <strong>積極型</strong>：技術面處於整理末端，若未來放量突破均線糾結區域，具備強勁反彈空間，建議搶佔起漲點。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：485~490元 &nbsp;|&nbsp; 賣出防守：530元</span></div>",
+          "overall_recommendation": "目前建議採取【中庸】策略。理由在於技術指標雖有好轉訊號，但籌碼面外資尚未翻多，股價仍處於震盪糾結的整理期，不宜過度積極追價，穩健佈局區間整理行情最為妥當。",
+          "financial": {
+            "Revenue_YoY": "+30.8%",
+            "Gross_Margin": "26.51%",
+            "EPS": "5.61 元"
+          }
+        },
+        {
           "date": "2026-11-27",
           "prev_price": "497.00",
           "price": "483.50",
@@ -10327,6 +10405,32 @@
     "00937B": {
       "name": "群益ESG投等債20+",
       "history": [
+        {
+          "date": "2026-11-30",
+          "prev_price": "14.26",
+          "price": "14.26",
+          "change": "+0.00%",
+          "technical": {
+            "MA_Trend": "站穩月線與季線，多頭架構不變",
+            "MA20": "14.26",
+            "MA60": "14.03",
+            "RSI_Value": "54.6 (偏多)",
+            "MACD_Status": "MACD 高檔死亡交叉或紅柱縮減，動能轉弱。"
+          },
+          "institutional": {
+            "Foreign": "+8,699 張",
+            "InvestmentTrust": "0 張",
+            "Dealer": "-5,591 張"
+          },
+          "advice": "00937B目前股價14.26元，漲跌幅維持0.00%，已站穩月季線，多頭結構穩固。雖MACD紅柱縮減顯示動能轉弱，但外資連日回補支撐強勁。建議投資人關注美債殖利率動態，採取分批布局策略，以利滾動式配置迎接降息循環帶來的資本利得空間，並留意自營商調節壓力。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：MACD出現死亡交叉跡象，且短線漲勢趨緩，保守型投資人建議於支撐區間布局以降低波動風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：14.05~14.15 元 &nbsp;|&nbsp; 賣出防守：14.50 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：均線呈現多頭排列，技術面偏強，中庸型投資人可沿月線支撐進行波段操作，保持現金流彈性。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：14.20~14.26 元 &nbsp;|&nbsp; 賣出防守：14.65 元</span></div><div>⚡ <strong>積極型</strong>：外資籌碼持續挹注，且長天期美債具備抗通膨與避險屬性，積極型可趁盤整震盪時分批加碼。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：14.26~14.30 元 &nbsp;|&nbsp; 賣出防守：14.80 元</span></div>",
+          "overall_recommendation": "推薦採取【中庸】策略。理由在於儘管技術面多頭架構明確且獲外資青睞，但技術指標MACD轉弱顯示短線震盪難免，不宜過度追價，採取分批買進並設定明確停利點最為穩健。",
+          "financial": {
+            "Premium_Discount": "",
+            "Expense_Ratio": "",
+            "Yield_Status": ""
+          }
+        },
         {
           "date": "2026-11-27",
           "prev_price": "14.31",
@@ -14273,6 +14377,32 @@
     "009816": {
       "name": "凱基台灣TOP 50 ETF",
       "history": [
+        {
+          "date": "2026-11-30",
+          "prev_price": "13.67",
+          "price": "13.67",
+          "change": "+0.00%",
+          "technical": {
+            "MA_Trend": "均線糾結，震盪整理",
+            "MA20": "14.17",
+            "MA60": "15.54",
+            "RSI_Value": "42.2 (偏空)",
+            "MACD_Status": "MACD 低檔黃金交叉或綠柱縮減，空方力道衰退。"
+          },
+          "institutional": {
+            "Foreign": "+3,317 張",
+            "InvestmentTrust": "0 張",
+            "Dealer": "-28,166 張"
+          },
+          "advice": "目前 009816 報價 13.67，漲跌幅為 +0.00%。技術面上均線呈糾結整理，雖 RSI 處於 42.2 弱勢區，但 MACD 綠柱縮減顯示空方力道減弱。籌碼面呈現外資買超而自營商大賣的拉鋸狀態，短線建議以區間震盪操作為主，密切留意 13.5 元支撐表現。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標偏弱且均線糾結，採取防禦性策略，等待市場方向明確後再行佈局。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：13.40~13.50 元 &nbsp;|&nbsp; 賣出防守：13.90 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：看好 MACD 空方力道衰退，於盤整區間內逢低分批建倉，追求穩定獲利。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：13.50~13.60 元 &nbsp;|&nbsp; 賣出防守：14.10 元</span></div><div>⚡ <strong>積極型</strong>：利用籌碼面外資買超的資金流動，在區間下緣積極介入，搶短反彈行情。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：13.65~13.70 元 &nbsp;|&nbsp; 賣出防守：14.25 元</span></div>",
+          "overall_recommendation": "建議採取【中庸】策略。目前股價 13.67 處於多空拉鋸，技術面轉強訊號不明確但下檔有支撐，適合在區間內分批佈局，並隨時觀察自營商調節力道是否減緩。",
+          "financial": {
+            "Premium_Discount": "",
+            "Expense_Ratio": "",
+            "Yield_Status": ""
+          }
+        },
         {
           "date": "2026-11-27",
           "prev_price": "13.71",
@@ -18221,6 +18351,32 @@
     "00631L": {
       "name": "元大台灣50正2",
       "history": [
+        {
+          "date": "2026-11-30",
+          "prev_price": "25.40",
+          "price": "25.40",
+          "change": "-0.00%",
+          "technical": {
+            "MA_Trend": "均線糾結，震盪整理",
+            "MA20": "27.47",
+            "MA60": "34.20",
+            "RSI_Value": "41.4 (偏空)",
+            "MACD_Status": "MACD 低檔黃金交叉或綠柱縮減，空方力道衰退。"
+          },
+          "institutional": {
+            "Foreign": "+9,084 張",
+            "InvestmentTrust": "+48 張",
+            "Dealer": "+78,337 張"
+          },
+          "advice": "目前00631L報價25.40元，漲跌幅為-0.00%。技術面上均線呈糾結震盪，雖RSI處於41.4偏弱區間，但MACD顯示空方力道衰退，且法人籌碼出現大幅回補，特別是自營商買超顯著。建議投資人密切觀察量能變化，若能有效突破盤整區間，可望展開反彈，操作上宜採分批佈局，嚴格控管槓桿風險。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：市場震盪整理且RSI偏弱，保守型投資人應避開槓桿波動，建議在顯著支撐位分批佈局。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：23.50~24.00 元 &nbsp;|&nbsp; 賣出防守：27.50 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：技術指標顯示空方力道減弱，且有法人籌碼支撐，中庸型投資人可於震盪區間內採取順勢操作。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：24.50~25.00 元 &nbsp;|&nbsp; 賣出防守：28.00 元</span></div><div>⚡ <strong>積極型</strong>：看好法人籌碼同步回補且MACD出現轉機，積極型投資人可在目前25.40元附近嘗試短線進場追漲。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：25.20~25.50 元 &nbsp;|&nbsp; 賣出防守：29.50 元</span></div>",
+          "overall_recommendation": "建議採取【中庸】策略。理由在於目前00631L處於均線糾結的盤整期，雖然法人籌碼大幅轉正提供下檔支撐，但RSI數值尚未轉強，採取中庸策略既能捕捉反彈契機，亦能保有足夠的資金彈性以應對震盪風險。",
+          "financial": {
+            "Premium_Discount": "",
+            "Expense_Ratio": "",
+            "Yield_Status": ""
+          }
+        },
         {
           "date": "2026-11-27",
           "prev_price": "25.50",
@@ -22208,6 +22364,32 @@
       "name": "元大台灣50",
       "history": [
         {
+          "date": "2026-11-30",
+          "prev_price": "92.40",
+          "price": "92.40",
+          "change": "+0.00%",
+          "technical": {
+            "MA_Trend": "均線糾結，震盪整理",
+            "MA20": "95.19",
+            "MA60": "104.94",
+            "RSI_Value": "43.0 (偏空)",
+            "MACD_Status": "MACD 低檔黃金交叉或綠柱縮減，空方力道衰退。"
+          },
+          "institutional": {
+            "Foreign": "+11,484 張",
+            "InvestmentTrust": "+2,150 張",
+            "Dealer": "-2,764 張"
+          },
+          "advice": "目前0050報價為92.40，漲跌幅維持+0.00%。技術面處於均線糾結後的整理期，RSI指標43.0顯示偏空，但MACD綠柱縮減展現空方動能減弱。籌碼面上，外資與投信呈現聯合買超，顯示大型權值股有築底支撐，建議投資人靜待均線翻揚訊號。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：市場趨勢不明確且技術面偏弱，保守型投資人應採取防禦策略，等待均線糾結轉向明確多頭後再分批佈局，降低進場風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：88.00~90.00元 &nbsp;|&nbsp; 賣出防守：96.00元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：考慮到外資籌碼持續回補，顯示下檔承接買盤積極。中庸型投資人可趁技術面整理階段，於支撐區間適度建立部位以參與反彈。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：91.00~92.00元 &nbsp;|&nbsp; 賣出防守：98.00元</span></div><div>⚡ <strong>積極型</strong>：MACD出現空方衰退跡象且外資大買，積極型投資人可根據當前92.40的股價輕量進場，運用槓桿或回檔加碼策略追求短線獲利。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：92.40元 &nbsp;|&nbsp; 賣出防守：95.00元</span></div>",
+          "overall_recommendation": "建議採【中庸】策略。目前籌碼面呈現法人連續買超，有利於盤勢築底，但在技術指標RSI偏弱且均線糾結背景下，不宜過度積極，建議採取分批佈局策略以平衡波動風險。",
+          "financial": {
+            "Premium_Discount": "",
+            "Expense_Ratio": "",
+            "Yield_Status": ""
+          }
+        },
+        {
           "date": "2026-11-27",
           "prev_price": "92.85",
           "price": "92.40",
@@ -26156,6 +26338,32 @@
       "name": "Invesco NASDAQ 100 ETF",
       "history": [
         {
+          "date": "2026-11-30",
+          "prev_price": "261.05",
+          "price": "268.05",
+          "change": "+2.68%",
+          "technical": {
+            "MA_Trend": "均線糾結，震盪整理",
+            "MA20": "272.45",
+            "MA60": "290.60",
+            "RSI_Value": "43.9 (偏空)",
+            "MACD_Status": "MACD 低檔黃金交叉或綠柱縮減，空方力道衰退。"
+          },
+          "institutional": {
+            "Foreign": "",
+            "InvestmentTrust": "",
+            "Dealer": ""
+          },
+          "advice": "QQQM目前報價268.05，單日強漲2.68%。儘管RSI處於43.9弱勢區，但MACD出現低檔黃金交叉且綠柱縮減，顯示空方力道衰退，短線技術面有觸底反彈跡象。目前均線仍處於糾結整理階段，建議投資人觀察後續能否站穩關鍵均線，以分批佈局取代全額追價。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：均線糾結且RSI尚未進入強勢區，風險趨避者應待確立多頭趨勢再進場，以免面臨整理回檔。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：255.00~260.00 元 &nbsp;|&nbsp; 賣出防守：285.00 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：看好MACD低檔黃金交叉的轉折訊號，採取區間操作策略，在震盪中累積部位。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：265.00~268.00 元 &nbsp;|&nbsp; 賣出防守：290.00 元</span></div><div>⚡ <strong>積極型</strong>：受惠單日強勁反彈，技術面釋出短期轉強訊號，適合搶短追求獲利，但須嚴設停損。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：268.05 元 &nbsp;|&nbsp; 賣出防守：278.00 元</span></div>",
+          "overall_recommendation": "推薦採取【中庸】策略。理由是儘管MACD轉正，但RSI數值偏低且均線糾結，市場仍存在整理壓力，採取分批佈局策略既能參與反彈趨勢，又可避免過早進場遭受震盪損失。",
+          "financial": {
+            "Premium_Discount": "",
+            "Expense_Ratio": "",
+            "Yield_Status": ""
+          }
+        },
+        {
           "date": "2026-11-27",
           "prev_price": "261.05",
           "price": "261.05",
@@ -30030,6 +30238,32 @@
     "XNAS.L": {
       "name": "Xtrackers Nasdaq 100 UCITS ETF (LSE)",
       "history": [
+        {
+          "date": "2026-11-30",
+          "prev_price": "60.86",
+          "price": "61.72",
+          "change": "+1.41%",
+          "technical": {
+            "MA_Trend": "均線糾結，震盪整理",
+            "MA20": "62.98",
+            "MA60": "67.28",
+            "RSI_Value": "43.4 (偏空)",
+            "MACD_Status": "MACD 零軸下死亡交叉，綠柱放大，空頭表態。"
+          },
+          "institutional": {
+            "Foreign": "",
+            "InvestmentTrust": "",
+            "Dealer": ""
+          },
+          "advice": "XNAS.L最新報價61.72，單日漲幅1.41%。雖短期出現反彈，但技術面MACD呈現零軸下死亡交叉且綠柱放大，顯示空頭壓力未除，加上RSI僅43.4，市場信心偏向疲弱。建議投資人於均線震盪格局中嚴控曝險，切勿過度追價，待指標築底回升後再行布局較為穩妥。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：MACD空頭表態風險仍高，保守型投資人應避開弱勢反彈，待技術指標轉強確認落底後再行介入。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：58.50~59.50 元 &nbsp;|&nbsp; 賣出防守：64.00 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：市場處於震盪整理，指標顯示偏空，建議以分批布局方式，平衡短線波動風險並觀察均線是否出現支撐。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：60.00~61.00 元 &nbsp;|&nbsp; 賣出防守：65.50 元</span></div><div>⚡ <strong>積極型</strong>：利用盤勢震盪與技術性反彈機會進行區間操作，需嚴格設定停損，以應對指標偏弱帶來的下行風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：61.50~61.72 元 &nbsp;|&nbsp; 賣出防守：63.00 元</span></div>",
+          "overall_recommendation": "推薦採取【保守】策略。主因是目前MACD綠柱放大且RSI處於43.4低檔，代表技術面仍未脫離空頭調整，過早進場恐面臨回測壓力，建議現金為王，觀察後續均線動向再伺機行動。",
+          "financial": {
+            "Premium_Discount": "",
+            "Expense_Ratio": "",
+            "Yield_Status": ""
+          }
+        },
         {
           "date": "2026-11-27",
           "prev_price": "58.24",
@@ -33909,6 +34143,32 @@
     "00919": {
       "name": "群益台灣精選高息",
       "history": [
+        {
+          "date": "2026-11-30",
+          "prev_price": "28.72",
+          "price": "28.72",
+          "change": "-0.00%",
+          "technical": {
+            "MA_Trend": "跌破所有均線，空頭排列",
+            "MA20": "29.91",
+            "MA60": "31.33",
+            "RSI_Value": "41.6 (偏空)",
+            "MACD_Status": "MACD 零軸下死亡交叉，綠柱放大，空頭表態。"
+          },
+          "institutional": {
+            "Foreign": "+215 張",
+            "InvestmentTrust": "0 張",
+            "Dealer": "-7,427 張"
+          },
+          "advice": "00919目前報價28.72元，雖今日持平，但技術面上已全面跌破均線且呈空頭排列，MACD零軸下死亡交叉且綠柱放大，顯示中線賣壓沉重。加上自營商大舉拋售7,427張，即便外資小幅買超，仍難掩短線弱勢格局。建議投資人避開殺跌風險，靜待技術指標回穩或底部訊號出現再行介入。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術面明顯轉弱，空頭格局確立，保守型投資人應嚴控資金水位，避免在均線空頭排列時盲目抄底。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：26.50~27.00元 &nbsp;|&nbsp; 賣出防守：29.50元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：籌碼面自營商賣壓沈重，雖然外資微幅買超，但不足以抵銷下行壓力，建議採用區間操作策略等待轉機。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：27.50~27.80元 &nbsp;|&nbsp; 賣出防守：29.20元</span></div><div>⚡ <strong>積極型</strong>：MACD綠柱放大顯示空方動能強勁，積極型投資人若欲介入需嚴格設立停損，並觀察外資後續是否持續回補以支撐股價。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：28.30~28.50元 &nbsp;|&nbsp; 賣出防守：29.00元</span></div>",
+          "overall_recommendation": "現階段推薦【保守】策略。原因在於股價已跌破所有均線且MACD顯示空頭表態，籌碼面亦遭受自營商大幅減碼壓力，市場缺乏明確反彈動能，建議投資人暫且觀望，優先保留現金等待更佳的買進價值區間。",
+          "financial": {
+            "Premium_Discount": "",
+            "Expense_Ratio": "",
+            "Yield_Status": ""
+          }
+        },
         {
           "date": "2026-11-27",
           "prev_price": "28.82",
