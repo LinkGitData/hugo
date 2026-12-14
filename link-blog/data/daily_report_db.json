@@ -6,8 +6,8 @@
         {
           "date": "2026-12-14",
           "prev_price": "310.00",
-          "price": "285.00",
-          "change": "-8.06%",
+          "price": "286.50",
+          "change": "-7.58%",
           "technical": {
             "MA_Trend": "跌破所有均線，空頭排列",
             "MA20": "360.58",
@@ -20,9 +20,9 @@
             "InvestmentTrust": "-2,063 張",
             "Dealer": "+7 張"
           },
-          "advice": "臻鼎-KY今日重挫7.74%收在286.00元，技術面已完全跌破所有均線呈空頭排列，且MACD於零軸下方死亡交叉，綠柱擴大顯示賣壓沉重。雖有外資微幅買超，但投信大舉提款逾2000張，籌碼明顯鬆動。建議投資人短線不宜接刀，應嚴控部位風險，待股價止跌回穩或底部型態成形後再行布局。",
-          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標全面轉弱且均線空頭排列，目前不確定性過高，應避免進場。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：250.00~260.00元 &nbsp;|&nbsp; 賣出防守：300.00元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：考量投信籌碼賣壓沉重，中庸策略應等待股價回測支撐並觀察法人賣壓是否減緩。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：270.00~275.00元 &nbsp;|&nbsp; 賣出防守：295.00元</span></div><div>⚡ <strong>積極型</strong>：雖技術面偏空，但短線急跌後若出現乖離過大反彈，可搶短操作但必須嚴設停損。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：280.00~286.00元 &nbsp;|&nbsp; 賣出防守：290.00元</span></div>",
-          "overall_recommendation": "建議採【保守】策略。目前臻鼎-KY技術與籌碼雙雙走弱，投信賣壓尚未消退，且股價已破位，此時盲目攤平風險過大，應優先保留現金靜待盤勢止穩。",
+          "advice": "臻鼎-KY今日重挫7.58%，收在286.50元，技術面已完全轉弱，跌破所有均線並呈現空頭排列。MACD零軸下死亡交叉且綠柱擴大，顯示賣壓沉重。雖外資微幅買超，但投信大幅提款超過兩千張，籌碼面明顯鬆動，建議投資人現階段以防禦為主，切勿盲目進場接刀，靜待量能收斂及指標背離訊號出現，尋求底部支撐確認。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標嚴重偏空，短期均線反壓沉重，建議完全空手觀望，保護本金優先。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：250.00~260.00元 &nbsp;|&nbsp; 賣出防守：300.00元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：股價跌破所有均線，建議等待指標修正，採取分批佈局策略以平攤風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：270.00~275.00元 &nbsp;|&nbsp; 賣出防守：295.00元</span></div><div>⚡ <strong>積極型</strong>：雖為空頭趨勢，但短線跌幅過大可能有反彈契機，僅適合極短線快進快出。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：285.00~286.50元 &nbsp;|&nbsp; 賣出防守：292.00元</span></div>",
+          "overall_recommendation": "現階段推薦【保守】策略。理由在於目前均線空頭排列，MACD綠柱放大顯示空方動能強勁，加上投信賣壓沉重，短線缺乏強勁反彈支撐，建議投資人暫時退場觀望，待市場止跌回穩後再行評估。",
           "financial": {
             "Revenue_YoY": "+12.5%",
             "Gross_Margin": "18.2%",
@@ -4254,9 +4254,9 @@
             "InvestmentTrust": "",
             "Dealer": ""
           },
-          "advice": "GOOGL目前股價為268.85元，單日下跌1.15%。技術面指標呈現全面轉弱，股價跌破所有關鍵均線形成空頭排列，且MACD於零軸下方出現死亡交叉，綠柱體放大顯示賣壓沉重，RSI指標處於37.2的偏空區域。短期市場情緒悲觀，建議投資人靜待技術性反彈跡象或指標修復後再行介入，目前應避免在下跌趨勢中盲目接刀。",
-          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標全面轉空，建議採取觀望策略，靜待股價回穩或指標脫離超賣區，規避短期波動風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：240~250 元 &nbsp;|&nbsp; 賣出防守：290 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：股價跌勢明顯，採取分批佈局策略，待股價出現初步止跌訊號後，再小量分攤成本以降低持倉風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：255~260 元 &nbsp;|&nbsp; 賣出防守：285 元</span></div><div>⚡ <strong>積極型</strong>：雖市場處於空頭，但風險偏好高者可嘗試搶短，若股價出現帶量反彈，可視為短線波段操作機會。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：265~268.85 元 &nbsp;|&nbsp; 賣出防守：278 元</span></div>",
-          "overall_recommendation": "現階段推薦採取【保守】策略。由於GOOGL技術面處於空頭排列且MACD綠柱持續放大，顯示賣壓未解，此時進場不確定性較高，宜待技術面築底完成後再進場佈局。",
+          "advice": "Alphabet目前股價268.85元，單日下跌1.15%。技術面上，股價已跌破所有均線呈空頭排列，RSI 37.2顯示市場動能疲弱，MACD於零軸下死亡交叉且綠柱放大，顯示下跌趨勢確立。建議投資人勿輕易攤平，應待技術面出現止跌訊號如底部背離或爆量長下影線後，再考量佈局，目前策略宜守不宜攻。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標顯示空方氣勢強勁，且股價位處所有均線之下，下跌風險尚未完全釋放，保守型應避開此趨勢。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：245~250元 &nbsp;|&nbsp; 賣出防守：285元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：考量Alphabet基本面優勢，但在空頭排列下，應採取分批佈局策略以平攤風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：255~260元 &nbsp;|&nbsp; 賣出防守：280元</span></div><div>⚡ <strong>積極型</strong>：雖處於空頭，但在接近支撐區時可嘗試極短線反彈搶進，但須嚴格執行停損以防趨勢持續惡化。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：265~268元 &nbsp;|&nbsp; 賣出防守：275元</span></div>",
+          "overall_recommendation": "建議採【保守】策略。主因是目前Alphabet均線結構呈現全面空頭排列，MACD綠柱放大代表空方動能強勁，尚未觀察到明顯的底部支撐，此時進場風險遠大於報酬，建議耐心觀察股價在關鍵支撐點位的表現再行決定。",
           "financial": {
             "Revenue_YoY": "+14.8%",
             "Gross_Margin": "56.4%",
@@ -8401,8 +8401,8 @@
         {
           "date": "2026-12-14",
           "prev_price": "482.00",
-          "price": "488.50",
-          "change": "+1.35%",
+          "price": "485.50",
+          "change": "+0.73%",
           "technical": {
             "MA_Trend": "跌破所有均線，空頭排列",
             "MA20": "485.23",
@@ -8415,9 +8415,9 @@
             "InvestmentTrust": "+118 張",
             "Dealer": "+50 張"
           },
-          "advice": "健鼎目前股價收於488.50元，漲幅1.35%。儘管籌碼面呈現外資與投信小幅買超的正面訊號，但技術面上仍處於所有均線之下的空頭排列，RSI指標偏空，顯示反彈力道疲弱。建議投資人現階段以防守為重，不宜過度追高，等待股價重新站回季線壓力區後再行布局，以降低技術面修正的風險。",
-          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術面處於空頭結構，大趨勢尚未轉強，保守策略建議採取場外觀望，避免在均線空頭排列時入市，保留現金等待底部確認。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：450元以下 &nbsp;|&nbsp; 賣出防守：520元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：考量籌碼面三大法人同步買超，雖空頭排列但具短線反彈契機，採取分批布局方式進場，並設定嚴格停損以控制風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：475~485元 &nbsp;|&nbsp; 賣出防守：515元</span></div><div>⚡ <strong>積極型</strong>：看好籌碼回流帶動短線超跌反彈，適合積極投資人嘗試短線進出，捕捉法人買超帶來的價差機會，若跌破支撐需即刻果斷執行停損。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：488.50元 &nbsp;|&nbsp; 賣出防守：505元</span></div>",
-          "overall_recommendation": "推薦採取【保守】策略。主因為雖然籌碼面出現法人回補跡象，但技術面跌破所有均線且處於空頭排列，趨勢未明前不宜貿然加碼，建議優先等待均線架構回穩。",
+          "advice": "健鼎目前股價收報485.50元，漲跌幅+0.73%。雖今日獲三大法人同步買超，籌碼面轉強，但技術面上仍處於均線空頭排列，且RSI指標47.6偏弱，顯示上方壓力沉重。建議投資人宜觀察後續能否站穩季線，在反彈格局中應嚴控風險，避免過度追高。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術面顯示仍屬空頭趨勢，且KD與均線未出現明顯反轉訊號，保守型投資人建議等待股價站穩所有均線後再行介入，以規避風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：450~460元 &nbsp;|&nbsp; 賣出防守：515元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：看好法人籌碼進駐提供支撐，中庸型投資人可在法人佈局的基礎上進行區間操作，逢低分批建倉，並設好停損保護。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：475~485元 &nbsp;|&nbsp; 賣出防守：520元</span></div><div>⚡ <strong>積極型</strong>：雖技術面空頭，但受惠法人買超動能，激進投資人可利用今日股價485.50元作為短線支撐，積極參與反彈行情，但需嚴格執行止損。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：485~490元 &nbsp;|&nbsp; 賣出防守：530元</span></div>",
+          "overall_recommendation": "建議採【保守】策略。儘管籌碼面呈現法人淨買入跡象，但技術面跌破所有均線且處於空頭排列，顯示空方壓力尚未完全緩解，現階段不宜過度積極，建議靜待技術面轉強後再擴大持股。",
           "financial": {
             "Revenue_YoY": "+30.8%",
             "Gross_Margin": "26.51%",
@@ -11188,8 +11188,8 @@
         {
           "date": "2026-12-14",
           "prev_price": "14.46",
-          "price": "14.43",
-          "change": "-0.21%",
+          "price": "14.44",
+          "change": "-0.14%",
           "technical": {
             "MA_Trend": "站穩所有均線，強勢多頭排列",
             "MA20": "14.25",
@@ -11202,9 +11202,9 @@
             "InvestmentTrust": "0 張",
             "Dealer": "+38,952 張"
           },
-          "advice": "00937B目前報價14.43元，雖小幅回檔0.21%，但技術面維持強勢多頭，站穩所有均線且MACD零軸上黃金交叉，顯示中長期買盤強勁。儘管外資微幅賣出，但自營商的大舉加碼顯示市場對投等債信心充沛。建議投資人可順勢操作，利用回檔時機分批布局，無需過度恐慌。",
-          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：重視資產安全性，看好債券長期配息價值，適合在技術面回測支撐時穩健布局。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：14.20~14.30元 &nbsp;|&nbsp; 賣出防守：15.00元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：兼顧成長與收益，目前指標偏多，可在修正時加碼，並設定合理的獲利了結區間。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：14.35~14.40元 &nbsp;|&nbsp; 賣出防守：14.80元</span></div><div>⚡ <strong>積極型</strong>：捕捉強勢多頭慣性，利用目前的技術偏多指標，在價格強勢時適度擴大曝險部位。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：14.40~14.45元 &nbsp;|&nbsp; 賣出防守：14.65元</span></div>",
-          "overall_recommendation": "推薦採取【中庸】策略。目前技術指標強勢且自營商籌碼集中，顯示多頭格局未破，採取中庸風格既能參與漲勢，又能保留適度現金於震盪時進行加減碼，平衡風險與報酬。",
+          "advice": "00937B目前報價14.44元，雖單日微跌0.14%，但技術面強勢，站穩均線且MACD零軸上黃金交叉，顯示多頭動能強勁。儘管外資小幅調節，但自營商大規模買超逾3.8萬張，籌碼集中度高。建議投資人可順勢操作，逢拉回布局以參與債券長線殖利率優勢。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標偏多，但考量保守型投資人偏重保本與穩定收益，建議在均線支撐附近布局。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：14.20~14.30元 &nbsp;|&nbsp; 賣出防守：14.80元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：MACD紅柱放大顯示多頭表態，適合在回檔至短均線處分批介入，平衡報酬風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：14.35~14.40元 &nbsp;|&nbsp; 賣出防守：14.95元</span></div><div>⚡ <strong>積極型</strong>：強勢多頭排列明顯，積極型可於現價附近強勢進場，並設定緊密的停損以防籌碼鬆動。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：14.44元 &nbsp;|&nbsp; 賣出防守：15.10元</span></div>",
+          "overall_recommendation": "推薦採取【中庸】策略。理由：雖然技術指標呈現完美多頭，且自營商買盤強力支持，但外資近期動作反覆，市場在創高後需留意回調壓力，分批布局能有效在享受成長空間的同時，降低短線波動風險。",
           "financial": {
             "Premium_Discount": "",
             "Expense_Ratio": "",
@@ -15420,8 +15420,8 @@
         {
           "date": "2026-12-14",
           "prev_price": "12.71",
-          "price": "12.83",
-          "change": "+0.94%",
+          "price": "12.84",
+          "change": "+1.02%",
           "technical": {
             "MA_Trend": "跌破所有均線，空頭排列",
             "MA20": "13.63",
@@ -15434,9 +15434,9 @@
             "InvestmentTrust": "0 張",
             "Dealer": "-195,210 張"
           },
-          "advice": "目前009816受技術面空頭排列及MACD綠柱放大影響，儘管今日股價上漲1.02%至12.84元，但技術指標RSI 35.5仍處偏弱區間。籌碼面顯示自營商大幅拋售，顯示法人態度轉趨謹慎，建議投資人靜待均線壓力有效化解，切勿在此時過度躁進佈局。",
-          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標顯示多項空頭訊號，均線壓力沉重，適合觀望等待盤勢完全落底。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：12.20 元 &nbsp;|&nbsp; 賣出防守：13.20 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：雖然均線呈現空頭，但外資近期出現買超，可考慮分批小量佈局以平均成本。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：12.50~12.60 元 &nbsp;|&nbsp; 賣出防守：13.00 元</span></div><div>⚡ <strong>積極型</strong>：看好今日價格回彈至12.84元展現韌性，風險承受度高者可嘗試搶短，但須嚴格執行停損。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：12.80 元 &nbsp;|&nbsp; 賣出防守：13.10 元</span></div>",
-          "overall_recommendation": "採取【保守】策略。原因在於技術面呈現空頭排列且MACD持續走弱，加上自營商賣壓沈重，雖然今日小幅反彈至12.84元，但籌碼與技術指標尚不支持反轉，保守操作可避免過早進場導致的虧損風險。",
+          "advice": "凱基台灣TOP 50 ETF目前股價12.84元，雖今日反彈1.02%，但技術面全面跌破均線呈空頭排列，且MACD於零軸下死亡交叉，空方趨勢仍強。儘管外資小幅買超，但自營商大規模減碼顯示機構法人信心不足。建議投資人避開破底風險，待技術指標修復及籌碼沉澱後再行布局，不宜過度追高。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：均線空頭排列且指標偏弱，市場不確定性高，應優先確保資金安全。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：11.50~11.80 元 &nbsp;|&nbsp; 賣出防守：13.20 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：雖出現反彈，但MACD綠柱放大暗示弱勢整理，採分批低接策略較穩健。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：12.00~12.30 元 &nbsp;|&nbsp; 賣出防守：13.00 元</span></div><div>⚡ <strong>積極型</strong>：看準外資買超契機嘗試短線操作，但在空頭架構下需嚴格執行停損。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：12.70~12.80 元 &nbsp;|&nbsp; 賣出防守：13.10 元</span></div>",
+          "overall_recommendation": "推薦採取【保守】策略。原因在於目前價格雖有1.02%的小漲，但技術面處於完全空頭趨勢，加上自營商賣壓沈重，短期內觸底反彈的機率偏低，建議投資人靜待均線翻揚或籌碼面明顯好轉後再進場。",
           "financial": {
             "Premium_Discount": "",
             "Expense_Ratio": "",
@@ -19654,8 +19654,8 @@
         {
           "date": "2026-12-14",
           "prev_price": "21.60",
-          "price": "22.27",
-          "change": "+3.10%",
+          "price": "22.23",
+          "change": "+2.92%",
           "technical": {
             "MA_Trend": "跌破所有均線，空頭排列",
             "MA20": "25.27",
@@ -19668,9 +19668,9 @@
             "InvestmentTrust": "-150 張",
             "Dealer": "-261,876 張"
           },
-          "advice": "00631L目前報價22.29元，單日上漲3.19%。儘管盤中反彈，但技術面均線空頭排列，MACD零軸下死亡交叉，籌碼面三大法人同步賣超，顯示下行壓力沉重。建議投資人勿過度解讀單日漲幅，應警惕盤勢仍處於弱勢整理階段，切勿輕易接刀。",
-          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標極弱且法人籌碼鬆動，槓桿型ETF在空頭趨勢下持有風險極高，建議全面空手避險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：暫不建議買進 &nbsp;|&nbsp; 賣出防守：22.29元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：空方趨勢明確，建議待股價築底回穩至均線上方後再考慮，目前應採觀望態度。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：20.50~21.00元 &nbsp;|&nbsp; 賣出防守：23.50元</span></div><div>⚡ <strong>積極型</strong>：看準反彈機會進行極短線交易，但需嚴守紀律，跌破前低立即停損，避免槓桿虧損擴大。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：22.00元 &nbsp;|&nbsp; 賣出防守：23.00元</span></div>",
-          "overall_recommendation": "推薦採取【保守】策略。原因在於目前均線呈現空頭排列且籌碼遭法人大規模賣超，槓桿型商品波動劇烈，在缺乏穩定支撐與法人買盤歸隊前，盲目進場風險遠大於報酬。",
+          "advice": "00631L當前報價22.23，雖今日短線反彈2.92%，但技術面已跌破所有均線呈空頭排列，MACD零軸下死叉且綠柱放大，顯示空方結構未改。籌碼面三大法人同步大幅賣超，自營商拋售壓力沈重，建議投資人應提高風險意識，避免過度追價，嚴控槓桿型標的波動風險。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標極度疲弱，且法人籌碼呈現潰散跡象，反彈空間有限，保守型投資人應採取空手策略以保全資本。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：暫不建議買進 &nbsp;|&nbsp; 賣出防守：23.50元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：考量槓桿風險與均線空頭排列，若出現反彈應視為逃命波，中庸投資人應趁反彈適度減碼，避免虧損擴大。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：19.50~20.00元 &nbsp;|&nbsp; 賣出防守：23.00元</span></div><div>⚡ <strong>積極型</strong>：僅適於具備高風險承受度者，利用今日2.92%反彈契機進行極短線操作，但須設嚴格停損以防空頭慣性延續。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：21.50~21.80元 &nbsp;|&nbsp; 賣出防守：22.80元</span></div>",
+          "overall_recommendation": "建議採取【保守】策略。目前00631L處於技術面空頭排列且籌碼極度惡化，槓桿型ETF在下跌趨勢中波動加劇，建議投資人靜待底部訊號明確或均線翻揚後再進場，切勿輕易摸底。",
           "financial": {
             "Premium_Discount": "",
             "Expense_Ratio": "",
@@ -23940,9 +23940,9 @@
             "InvestmentTrust": "+693 張",
             "Dealer": "-107,869 張"
           },
-          "advice": "0050目前報價87.00，雖今日微漲0.99%，但技術面已跌破所有均線呈空頭排列，且MACD於零軸下死亡交叉，綠柱擴大顯示弱勢。外資與自營商呈現大幅賣超，籌碼結構不穩。建議投資人避開接刀，耐心等待技術面打底或籌碼沉澱後再布局。",
-          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：目前技術指標偏空且籌碼面賣壓沉重，保守型投資人應嚴格空手，避免在高檔修正期間遭套牢。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：80.00~82.00元 &nbsp;|&nbsp; 賣出防守：95.00元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：市場趨勢明顯向下，中庸型投資人應採取分批布局策略，避免一次性重押以降低市場震盪風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：84.00元 &nbsp;|&nbsp; 賣出防守：92.00元</span></div><div>⚡ <strong>積極型</strong>：技術面雖為空頭但近日出現微幅反彈，積極型投資人可嘗試搶短，惟需嚴格設定停損以控管風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：86.50~87.00元 &nbsp;|&nbsp; 賣出防守：85.00元停損</span></div>",
-          "overall_recommendation": "建議採【保守】策略。原因為目前指數跌破所有均線，MACD呈空頭格局，加上外資與自營商聯手大幅賣超，顯示大盤買盤力道薄弱，現階段應優先保本，靜待明確止跌訊號出現。",
+          "advice": "0050目前雖小幅反彈1.04%至87.05元，但技術面跌破所有均線呈空頭排列，MACD於零軸下死亡交叉且綠柱放大，顯示弱勢格局未改。加上外資與自營商呈現雙向賣超，籌碼結構混亂，建議投資人靜待止跌訊號出現，切勿急於擴大部位，避開空頭賣壓風險。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標偏弱且法人籌碼呈現淨流出，保守型投資人應嚴控風險，避免過早進場接刀，採取空手觀望策略。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：80.00~82.00元 &nbsp;|&nbsp; 賣出防守：90.00元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：考量技術面空頭排列，適合採取區間操作，僅於股價超跌時分批佈局，並設定嚴格的停損紀律以保護本金。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：84.00~85.00元 &nbsp;|&nbsp; 賣出防守：89.00元</span></div><div>⚡ <strong>積極型</strong>：看準反彈契機，但在均線空頭排列下風險極高，適合利用短期反彈機會進行高出低進的短線操作。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：86.00~87.05元 &nbsp;|&nbsp; 賣出防守：88.50元</span></div>",
+          "overall_recommendation": "現階段推薦【保守】策略。主因是0050目前均線呈現完整的空頭排列，MACD空頭指標明確，配合外資大規模賣超的沉重籌碼壓力，市場回檔風險顯著，建議保持現金為王，等待大盤站回均線後再行布局。",
           "financial": {
             "Premium_Discount": "",
             "Expense_Ratio": "",
@@ -28174,9 +28174,9 @@
             "InvestmentTrust": "",
             "Dealer": ""
           },
-          "advice": "QQQM目前報價263.72元，雖今日反彈1.23%，但技術面仍受制於均線空頭排列，壓力顯著。MACD綠柱縮減與RSI處於42.9的偏空區間，顯示短線空方力道減弱但修正尚未完成。建議採取分批佈局策略，優先觀察能否站穩關鍵支撐，切勿過度追價，維持資金彈性。",
-          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：均線呈現空頭排列，風險仍高，建議採等待突破確認訊號後的保守防禦策略。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：250.00~255.00元 &nbsp;|&nbsp; 賣出防守：275.00元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：看好MACD低檔轉強潛力，採取區間震盪布局，待站穩均線後逐步加碼。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：260.00~263.00元 &nbsp;|&nbsp; 賣出防守：280.00元</span></div><div>⚡ <strong>積極型</strong>：趁短線反彈動能進場搶反彈，嚴格執行紀律停損以應對空頭排列的市場結構。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：263.72元 &nbsp;|&nbsp; 賣出防守：270.00元</span></div>",
-          "overall_recommendation": "推薦採取【中庸】策略。儘管空頭格局未變，但MACD出現止跌訊號，顯示下跌動能衰竭。建議投資人採取分批佈局，在不追高前提下，於支撐區間建立部位，以平衡潛在的回升報酬與目前的空頭風險。",
+          "advice": "QQQM目前報價263.72元，雖今日反彈1.23%，但技術面仍受制於均線空頭排列，壓力沉重。目前MACD綠柱縮減顯示空方力道暫緩，RSI處於42.9弱勢區間。建議投資人密切留意是否能有效站回短期均線，否則在趨勢反轉前，操作應保持謹慎，避免過度追高。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：均線空頭趨勢未解，下跌風險仍存，保守型投資人建議等待確認底部支撐。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：245~250元 &nbsp;|&nbsp; 賣出防守：285元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：看好MACD低檔轉強跡象，可在技術修正後進行低接布局，分批建立部位。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：258~260元 &nbsp;|&nbsp; 賣出防守：278元</span></div><div>⚡ <strong>積極型</strong>：利用今日1.23%漲幅的動能，嘗試在指標反彈初期搶短，並設定嚴格停損。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：263~264元 &nbsp;|&nbsp; 賣出防守：272元</span></div>",
+          "overall_recommendation": "採取中庸策略。考量目前均線仍呈空頭排列，不宜過度積極追價，但MACD綠柱縮減暗示殺盤力道減弱，建議採取分批逢低承接的方式，平衡風險與潛在反彈空間。",
           "financial": {
             "Premium_Discount": "",
             "Expense_Ratio": "",
@@ -32335,9 +32335,9 @@
             "InvestmentTrust": "",
             "Dealer": ""
           },
-          "advice": "XNAS目前報價61.48元，漲幅0.26%。技術面上跌破所有均線呈空頭排列，但RSI為44.0且MACD綠柱縮減，顯示空方力道減弱。考量整體趨勢偏弱，建議採取分批佈局策略，靜待均線壓力有效化解後再加大部位，風險控管優先。",
-          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：均線呈現空頭排列風險仍高，建議等待確認站穩季線後再進場。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：58.00~59.00 元 &nbsp;|&nbsp; 賣出防守：65.00 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：MACD出現空方衰退跡象，可視為中長期築底過程中的適度布局機會。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：60.50~61.50 元 &nbsp;|&nbsp; 賣出防守：64.00 元</span></div><div>⚡ <strong>積極型</strong>：利用盤勢震盪與技術指標低檔反轉訊號，進行短線搶反彈操作。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：61.48 元 (現價進場) &nbsp;|&nbsp; 賣出防守：62.80 元</span></div>",
-          "overall_recommendation": "建議採取【中庸】策略。儘管MACD出現黃金交叉跡象，但技術指標仍受空頭排列壓制，不宜過度追價，建議於關鍵支撐區域分批佈局，以應對大盤後續可能的波動與修正風險。",
+          "advice": "目前 XNAS.L 報價 61.48，雖有 +0.26% 小漲，但技術面處於均線下方且為空頭排列，RSI 44.0 顯示動能疲軟。儘管 MACD 綠柱縮減暗示空方力道減弱，但整體尚未扭轉跌勢。建議投資人密切觀察是否能重新站回短期均線，否則在趨勢不明下，切勿過度追價，宜採取防禦性操作並嚴格控管資產配置。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術面處於空頭排列，風險極高，保守型投資人應嚴格執行停損，避免在弱勢震盪中盲目加碼。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：58.50~59.00 元 &nbsp;|&nbsp; 賣出防守：63.50 元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：MACD 綠柱縮減顯示下跌動能稍緩，可於低檔分批佈局，但需觀察技術面能否出現反彈訊號。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：60.00~60.50 元 &nbsp;|&nbsp; 賣出防守：64.00 元</span></div><div>⚡ <strong>積極型</strong>：看準 MACD 黃金交叉的短線反彈契機，採取快進快出策略，嚴設止損以應對未完成的空頭修正。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：61.30~61.50 元 &nbsp;|&nbsp; 賣出防守：62.50 元</span></div>",
+          "overall_recommendation": "建議採取【保守】策略。主因是目前價格 61.48 仍受壓於均線空頭排列，顯示上方賣壓沈重，且 RSI 偏空，雖有 +0.26% 微漲，但反轉訊號未明，建議靜待技術面回穩再進場。",
           "financial": {
             "Premium_Discount": "",
             "Expense_Ratio": "",
@@ -36486,8 +36486,8 @@
         {
           "date": "2026-12-14",
           "prev_price": "26.49",
-          "price": "26.48",
-          "change": "-0.04%",
+          "price": "26.50",
+          "change": "+0.04%",
           "technical": {
             "MA_Trend": "跌破所有均線，空頭排列",
             "MA20": "28.21",
@@ -36500,9 +36500,9 @@
             "InvestmentTrust": "0 張",
             "Dealer": "-232,764 張"
           },
-          "advice": "目前00919報價26.49元，漲跌幅持平。技術面呈現空頭排列，MACD於零軸下方死亡交叉且綠柱放大，指標RSI僅32.1，顯示賣壓沉重。籌碼面法人大幅調節，外資與自營商合計賣超逾26萬張，短期偏空趨勢明確，建議投資人暫避鋒芒，不宜過早猜測底部，等待技術指標修正及賣壓減緩後再行布局。",
-          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術面與籌碼面均顯示弱勢，保守型投資人應採取空手觀望，靜待市場築底跡象，避免在空頭排列期間承接風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：24.50~25.00元 &nbsp;|&nbsp; 賣出防守：27.50元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：考量除息需求與高股息特性，採分批布局策略，建議在跌幅收斂且RSI脫離過冷區後，再分批進場以分散持有成本。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：25.50~26.00元 &nbsp;|&nbsp; 賣出防守：27.20元</span></div><div>⚡ <strong>積極型</strong>：空頭態勢明顯，積極型可利用短線超賣區間搶反彈，但務必設好嚴格停損，以免陷入盤跌風險。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：26.30~26.40元 &nbsp;|&nbsp; 賣出防守：26.90元</span></div>",
-          "overall_recommendation": "目前建議採取【保守】策略。原因在於指標顯示空頭排列且籌碼極度混亂，外資與自營商大規模提款，顯示市場賣壓尚未消化完畢，現階段進場極易受傷，宜耐心等待底部型態明確。",
+          "advice": "00919目前收於26.50元，漲跌幅為+0.04%。技術面已跌破所有均線呈空頭排列，RSI來到偏空的32.1，且MACD綠柱放大，顯示下行壓力沉重。加上外資與自營商賣壓洶湧，籌碼極度渙散，建議投資人現階段不宜過度進場接刀，務必耐心等待技術指標修正完畢，確認底部訊號出現後再考慮分批佈局。",
+          "suggested_price": "<div style='margin-bottom: 8px;'>🛡️ <strong>保守型</strong>：技術指標極弱且法人賣壓沉重，避開風險為首要任務，等待指數回穩再說。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：24.00~25.00元 &nbsp;|&nbsp; 賣出防守：27.50元</span></div><div style='margin-bottom: 8px;'>⚖️ <strong>中庸型</strong>：市場呈現空頭架構，採分批承接策略，平均成本並適度參與未來除息後的反彈行情。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：25.00~26.00元 &nbsp;|&nbsp; 賣出防守：27.20元</span></div><div>⚡ <strong>積極型</strong>：雖技術面偏空，但若見到急跌造成的乖離率過大，可採取搶短策略，並嚴格執行紀律停損。<br><span style='color: #2563eb; font-weight: 600; padding-left: 24px;'>➔ 推薦買進：26.00~26.30元 &nbsp;|&nbsp; 賣出防守：26.80元</span></div>",
+          "overall_recommendation": "保守。目前00919技術指標全面走空，且自營商賣壓巨大，市場信心疲弱。此階段應採取保守策略，避免在下跌趨勢中頻繁交易，建議預留現金等待更明確的止跌訊號與籌碼改善跡象。",
           "financial": {
             "Premium_Discount": "",
             "Expense_Ratio": "",
